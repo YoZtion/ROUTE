@@ -1,0 +1,28 @@
+{
+  "dataset": "GenImage",
+  "k": 10,
+  "run_indices": [
+    0
+  ],
+  "rpc_eval_beta_scale": 0.35487,
+  "sglr_weight_mode": "support",
+  "margin": 0.3,
+  "threshold": 0.5,
+  "generator_biases": {},
+  "generator_order": [
+    "BigGAN",
+    "Midjourney",
+    "Wukong",
+    "SD1.4",
+    "SD1.5",
+    "ADM",
+    "GLIDE",
+    "VQDM"
+  ],
+  "retrieval_topk": 10,
+  "retrieval_image_weight": 0.001,
+  "layer_power": 1.96191,
+  "std_power": 0.14205,
+  "ridge": 0.12162,
+  "C": 355.73235
+}
